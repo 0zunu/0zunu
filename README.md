@@ -178,9 +178,9 @@
 <!-- https://github.com/jamesgeorge007/github-activity-readme -->
 <!--START_SECTION:activity-->
 
-1. ❌ Closed PR [#1](https://github.com/0zunu/github-profile-views-counter/pull/1) in [0zunu/github-profile-views-counter](https://github.com/0zunu/github-profile-views-counter)
-2. 🔒 Closed issue [#134](https://github.com/0zunu/Status-Page-Advanced/issues/134) in [0zunu/Status-Page-Advanced](https://github.com/0zunu/Status-Page-Advanced)
-3. ℹ️ Labeled issue [#134](https://github.com/0zunu/Status-Page-Advanced/issues/134) in [0zunu/Status-Page-Advanced](https://github.com/0zunu/Status-Page-Advanced)
+1. ℹ️ Labeled issue [#135](https://github.com/0zunu/Status-Page-Advanced/issues/135) in [0zunu/Status-Page-Advanced](https://github.com/0zunu/Status-Page-Advanced)
+2. ℹ️ Labeled issue [#135](https://github.com/0zunu/Status-Page-Advanced/issues/135) in [0zunu/Status-Page-Advanced](https://github.com/0zunu/Status-Page-Advanced)
+3. ❗ Opened issue [#135](https://github.com/0zunu/Status-Page-Advanced/issues/135) in [0zunu/Status-Page-Advanced](https://github.com/0zunu/Status-Page-Advanced)
 4. ℹ️ Labeled issue [#134](https://github.com/0zunu/Status-Page-Advanced/issues/134) in [0zunu/Status-Page-Advanced](https://github.com/0zunu/Status-Page-Advanced)
 5. ❗ Opened issue [#134](https://github.com/0zunu/Status-Page-Advanced/issues/134) in [0zunu/Status-Page-Advanced](https://github.com/0zunu/Status-Page-Advanced)
 <!--END_SECTION:activity-->
